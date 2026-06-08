@@ -2,7 +2,5 @@ services:
   - type: web
     name: helloworld
     runtime: docker
+    dockerfilePath: ./Dockerfile
     healthCheckPath: /health
-    envVars:
-      - key: PORT
-        generateValue: false
